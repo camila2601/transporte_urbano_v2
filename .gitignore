@@ -1,0 +1,33 @@
+# Python virtual environments
+venv/
+.venv/
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+
+# Generated data files (avoid committing large datasets, but keep the source)
+data/*.csv
+data/*.parquet
+
+# IDE / Editor
+.vscode/
+.idea/
+
+# Environment variables and secrets
+.env
+*.pem
+
+# Modelos de Machine Learning entrenados. Son archivos binarios y pesados.
+models/*.joblib
+
+# Archivos de sistema operativo (opcional, pero buena práctica)
+.DS_Store
+Thumbs.db
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Distribution / build
+dist/
+build/
